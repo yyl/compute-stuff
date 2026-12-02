@@ -1,10 +1,4 @@
 # Monthly sleep and readiness data
-- month: "2025-11"
-  median_readiness_score: 76.00
-  avg_readiness_score: 76.27
-  median_sleep_score: 78.00
-  avg_sleep_score: 77.46
-
 - month: "2025-12"
   median_readiness_score: 75.00
   avg_readiness_score: 73.45
@@ -72,8 +66,14 @@
   avg_sleep_score: 73.83
 
 - month: "2026-11"
-  median_readiness_score: 77.00
-  avg_readiness_score: 76.67
-  median_sleep_score: 73.00
-  avg_sleep_score: 72.41
+  median_readiness_score: 78.00
+  avg_readiness_score: 77.23
+  median_sleep_score: 73.50
+  avg_sleep_score: 72.47
+
+- month: "2026-12"
+  median_readiness_score: 65.00
+  avg_readiness_score: 65.00
+  median_sleep_score: 70.00
+  avg_sleep_score: 70.00
 

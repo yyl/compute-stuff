@@ -1,16 +1,4 @@
 # Monthly code activity data
-- month: "2025-11"
-  commits: 6
-  repos_touched: 2
-  public_commits: 6
-  private_commits: 0
-  public_repos_touched: 2
-  private_repos_touched: 0
-  public_additions: 287
-  private_additions: 0
-  public_deletions: 1
-  private_deletions: 0
-
 - month: "2025-12"
   commits: 27
   repos_touched: 6
@@ -144,14 +132,26 @@
   private_deletions: 5533
 
 - month: "2026-11"
-  commits: 116
-  repos_touched: 9
-  public_commits: 53
-  private_commits: 63
+  commits: 127
+  repos_touched: 10
+  public_commits: 58
+  private_commits: 69
   public_repos_touched: 4
-  private_repos_touched: 5
-  public_additions: 43244
-  private_additions: 31788
-  public_deletions: 36051
-  private_deletions: 4293
+  private_repos_touched: 6
+  public_additions: 43359
+  private_additions: 36854
+  public_deletions: 36140
+  private_deletions: 4354
+
+- month: "2026-12"
+  commits: 1
+  repos_touched: 1
+  public_commits: 1
+  private_commits: 0
+  public_repos_touched: 1
+  private_repos_touched: 0
+  public_additions: 3
+  private_additions: 0
+  public_deletions: 3
+  private_deletions: 0
 

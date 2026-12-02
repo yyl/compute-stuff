@@ -1,8 +1,4 @@
 # Monthly travel activity data
-- month: "2025-11"
-  checkins: 43
-  unique_places: 41
-
 - month: "2025-12"
   checkins: 28
   unique_places: 26
@@ -48,6 +44,10 @@
   unique_places: 19
 
 - month: "2026-11"
-  checkins: 36
-  unique_places: 35
+  checkins: 43
+  unique_places: 41
+
+- month: "2026-12"
+  checkins: 1
+  unique_places: 1
 

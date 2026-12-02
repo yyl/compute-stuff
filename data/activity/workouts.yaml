@@ -1,9 +1,4 @@
 # Monthly workout activity data
-- month: "2025-11"
-  workouts: 12
-  total_minutes: 379
-  total_calories: 3001.24
-
 - month: "2025-12"
   workouts: 11
   total_minutes: 242
@@ -60,7 +55,7 @@
   total_calories: 4606.47
 
 - month: "2026-11"
-  workouts: 10
-  total_minutes: 676
-  total_calories: 3381.51
+  workouts: 11
+  total_minutes: 770
+  total_calories: 3531.05
 
