@@ -1,9 +1,4 @@
 # Monthly movies activity data
-- month: "2025-12"
-  movies_watched: 5.00
-  minutes_watched: 426
-  avg_rating: 3.50
-
 - month: "2026-01"
   movies_watched: 1.00
   minutes_watched: 149
@@ -43,4 +38,9 @@
   movies_watched: 3.00
   minutes_watched: 364
   avg_rating: 2.67
+
+- month: "2026-12"
+  movies_watched: 1.00
+  minutes_watched: 109
+  avg_rating: 3.00
 

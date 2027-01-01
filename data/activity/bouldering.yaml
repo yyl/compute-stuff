@@ -56,10 +56,10 @@
   grade_counts: {"V2": 1, "V3": 5}
 
 - month: "2026-11"
-  climbing_days: 2
-  sends: 7
-  flashes: 0
-  onsights: 1
+  climbing_days: 5
+  sends: 28
+  flashes: 2
+  onsights: 7
   hardest_v_grade: 4
-  grade_counts: {"V3": 6, "V4": 1}
+  grade_counts: {"V2": 11, "V3": 13, "V4": 4}
 

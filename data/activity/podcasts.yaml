@@ -1,15 +1,9 @@
 # Monthly podcasts activity data
-- month: "2025-12"
-  feeds_added: 4
-  feeds_removed: 0
-  episodes_played: 33
-  minutes_listened: 937
-
 - month: "2026-01"
   feeds_added: 1
   feeds_removed: 0
-  episodes_played: 22
-  minutes_listened: 902
+  episodes_played: 21
+  minutes_listened: 810
 
 - month: "2026-02"
   feeds_added: 3
@@ -50,30 +44,30 @@
 - month: "2026-08"
   feeds_added: 0
   feeds_removed: 0
-  episodes_played: 50
-  minutes_listened: 2619
+  episodes_played: 48
+  minutes_listened: 2444
 
 - month: "2026-09"
   feeds_added: 0
   feeds_removed: 1
-  episodes_played: 76
-  minutes_listened: 4392
+  episodes_played: 75
+  minutes_listened: 4298
 
 - month: "2026-10"
   feeds_added: 0
   feeds_removed: 0
-  episodes_played: 90
-  minutes_listened: 7188
+  episodes_played: 84
+  minutes_listened: 6544
 
 - month: "2026-11"
   feeds_added: 0
   feeds_removed: 5
-  episodes_played: 60
-  minutes_listened: 3960
+  episodes_played: 55
+  minutes_listened: 3448
 
 - month: "2026-12"
   feeds_added: 0
   feeds_removed: 0
-  episodes_played: 4
-  minutes_listened: 223
+  episodes_played: 42
+  minutes_listened: 2887
 

@@ -1,13 +1,4 @@
 # Monthly reading activity data
-- month: "2025-12"
-  articles_archived: 54
-  total_words: 116037
-  time_spent_minutes: 466
-  avg_reading_speed: 249
-  max_words_per_article: 12025
-  median_words_per_article: 1638
-  min_words_per_article: 288
-
 - month: "2026-01"
   articles_archived: 26
   total_words: 54471
@@ -106,4 +97,13 @@
   max_words_per_article: 3294
   median_words_per_article: 2232
   min_words_per_article: 482
+
+- month: "2026-12"
+  articles_archived: 15
+  total_words: 35357
+  time_spent_minutes: 141
+  avg_reading_speed: 251
+  max_words_per_article: 4596
+  median_words_per_article: 2301
+  min_words_per_article: 321
 
